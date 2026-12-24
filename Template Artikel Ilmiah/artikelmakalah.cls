@@ -1,7 +1,7 @@
 % !TeX root = ./main.tex
-
+s
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesClass{artikelmakalah}[2026/09/22 v2.0 Template Artikel dan Makalah]
+\ProvidesClass{artikelmakalah}[2026/12/24 v2.0 Template Artikel dan Makalah]
 
 %===========================%
 %     Key Value Options     %
@@ -15,7 +15,7 @@
 % \DeclareStringOption[initial]{key}[default]
 % 
 % initial: Nilai default bila tidak disebut, seperti 
-% \[]{XXX}
+%          \usepackage[]{XXX}
 % key    : Nama setelan untuk \usepackage[key]{XXX}
 % default: Nilai bawaan key bila hanya ditulis 
 %          \usepackage[key]{XXX}
@@ -49,7 +49,7 @@
 \DeclareStringOption[false]{sansstructure}[true]
 
 % --- Pilihan Penomoran Heading ---
-%     Pilihan: alpha, alphabig, multi, multibig, lowlevel
+%     Pilihan: alpha, alpha-mag, multi, multi-mag, lowlevel
 %     Default: alpha
 \DeclareStringOption[alpha]{heading}[alpha]
 
