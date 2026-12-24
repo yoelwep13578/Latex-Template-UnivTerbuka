@@ -332,3 +332,19 @@ _Template_ ini dapat Anda gunakan untuk menulis dengan mengikuti cara ini:
 Panduan lengkapnya dapat Anda baca di Wiki _Getting Started_
 
 <p align="center"><a href="https://github.com/yoelwep13578/Latex-Template-UnivTerbuka/wiki/Getting-Started" target="_blank"><img alt="Wiki: Getting Started" src="https://img.shields.io/badge/Baca%20Wiki-Getting%20Started-black?style=for-the-badge&logo=Wikibooks" /></a></p>
+
+
+
+<br><br><br><br>
+
+## Bintang Kejora
+
+<div align=center>
+<a href="https://www.star-history.com/?repos=yoelwep13578%2Flatex-template-univterbuka&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=yoelwep13578/latex-template-univterbuka&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=yoelwep13578/latex-template-univterbuka&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=yoelwep13578/latex-template-univterbuka&type=date&legend=top-left" />
+ </picture>
+</a>
+</div>
