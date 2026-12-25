@@ -204,33 +204,28 @@ pada bagian kanan atas, lalu pilih _**Download ZIP**_.
 
 Setiap _template_ memiliki struktur dasar seperti ini:
 
-```mermaid
----
-config:
-  treeView:
-    showIcons: true
-  themeVariables:
-    fontFamily: "Calibri, Hack"
----
-
-treeView
-
-<i>Template</i> yang Anda Pilih/
-├── image/ ## Tempat taruh gambar
-├── pdf/ ## Tempat taruh render/dokumen/diagram PDF
-├── preset/ ## Kumpulan file & folder pengaturan
-├── section/ ## Kumpulan bagian atau bab yang sudah dipecah
-│
-├── artikelmakalah.cls ## Document class template ini
-├── indonesian.lbx
-├── indonesian-apa.lbx
-├── indonesian-apa6.lbx
-├── indonesian-ieee.lbx
-├── main.tex :::highlight
-├── glossary.tex   ## Isi daftar istilah (bib)
-├── reference.bib  ## Isi daftar pustaka (bib)
-└── variable.tex   ## Simpanan data nama, kelas, dll.
-```
+    Template yang Anda Pilih/
+    ├── image/
+    │   └── ...(kumpulan gambar)
+    │
+    ├── pdf/
+    │   └── ...(kumpulan PDF)
+    │
+    ├── preset/
+    │   └── ... (kumpulan folder dan file setelan)
+    │
+    ├── section/
+    │   └── ... (kumpulan bagian atau bab yang sudah dipecah)
+    │
+    ├── artikelmakalah.cls
+    ├── indonesian.lbx
+    ├── indonesian-apa.lbx
+    ├── indonesian-apa6.lbx
+    ├── indonesian-ieee.lbx
+    ├── main.tex
+    ├── glossary.tex
+    ├── reference.bib
+    └── variable.tex
 
 - _Folder_ `/image` untuk menyimpan gambar. Anda dapat meletakkan semua gambar yang diperlukan ke dalam _folder_ ini.
 
