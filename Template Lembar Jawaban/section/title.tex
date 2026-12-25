@@ -31,15 +31,15 @@
         \ifundef{\judul}{%
             \ifdef{\tugasKe}{%
                 \ifundef{\captionsindonesian}{%
-                    \LembarJawaban\ for \Tugas\ \tugasKe
+                    \lembarjawabanname\ for \tugasname\ \tugasKe
                 }{%
-                    \LembarJawaban\ \Tugas\ \tugasKe
+                    \lembarjawabanname\ \tugasname\ \tugasKe
                 }%
             }{%
                 \ifundef{\captionsindonesian}{%
-                    \skemaPembelajaran\ \LembarJawaban
+                    \skemaPembelajaran\ \lembarjawabanname
                 }{%
-                    \LembarJawaban\ \skemaPembelajaran
+                    \lembarjawabanname\ \skemaPembelajaran
                 }%
             }%
         }{%
@@ -49,10 +49,10 @@
     
     % Afiliasi
     \ifundef{\captionsindonesian}{%
-        \prodi\ \ProgramStudi\ --- \Fakultas\ of \fakultas \\
+        \prodi\ \programstudiname\ --- \fakultasname\ of \fakultas \\
         \kampusENG
     }{%
-        \ProgramStudi\ \prodi\ --- \Fakultas\ \fakultas \\
+        \programstudiname\ \prodi\ --- \fakultasname\ \fakultas \\
         \kampus
     }%
     
@@ -62,17 +62,17 @@
     % --- Tabel Identitas ---
     {\small\noindent
         \begin{tabular*}{\textwidth}{@{} l @{\extracolsep{\fill}} l @{}}
-            \textbf{\Nama:} \namaMahasiswa & \textbf{\Pengampu:} \namaPengampu \\
-            \textbf{\NomorIndukM:} \nimMahasiswa & \textbf{\Kelas\ / \Sesi:} \kodeKelas\ / \sesiKe \\
+            \textbf{\namaname:} \namaMahasiswa & \textbf{\pengampuname:} \namaPengampu \\
+            \textbf{\nimname:} \nimMahasiswa & \textbf{\kelasname\ / \sesiname:} \kodeKelas\ / \sesiKe \\
             \ifdefstring{\negaraMahasiswa}{Indonesia}{%
                 \ifdefstring{\kampus}{Universitas Terbuka}{%
-                    \textbf{\UTDaerah:} \daerahKampus
+                    \textbf{\utdaerahname:} \daerahKampus
                 }{%
-                    \textbf{\Daerah:} \daerahKampus
+                    \textbf{\daerahname:} \daerahKampus
                 }%
             }{%
-                \textbf{\UTLLN:} \negaraMahasiswa
-            } & \textbf{\MataKuliah:} \namaMataKuliah \\
+                \textbf{\utllnname:} \negaraMahasiswa
+            } & \textbf{\matakuliahname:} \namaMataKuliah \\
         \end{tabular*}
     \par}
     
@@ -84,15 +84,15 @@
 %            hline{2-6, 8-Z}={3-Z}{dashed, gray},
 %            column{2}={colsep=2pt}
 %        }
-%        \Nama &:& \SetCell[c=3]{l} \namaMahasiswa && \\
-%        \NomorIndukM &:& \SetCell[c=3]{l} \nimMahasiswa && \\
-%        \ProgramStudi &:& \SetCell{font=\ttfamily, bg=graybg} \kodeProdi & \SetCell[c=2]{l} \prodi & \\
-%        \Fakultas &:& \SetCell{font=\ttfamily, bg=graybg} \kodeFakultas & \SetCell[c=2]{l} \fakultas & \\
-%        \UPBJJ &:& \SetCell{font=\ttfamily, bg=graybg} \kodeDaerah & \SetCell[c=2]{l} \daerahKampus & \\
+%        \namaname &:& \SetCell[c=3]{l} \namaMahasiswa && \\
+%        \nimname &:& \SetCell[c=3]{l} \nimMahasiswa && \\
+%        \programstudiname &:& \SetCell{font=\ttfamily, bg=graybg} \kodeProdi & \SetCell[c=2]{l} \prodi & \\
+%        \fakultasname &:& \SetCell{font=\ttfamily, bg=graybg} \kodeFakultas & \SetCell[c=2]{l} \fakultas & \\
+%        \upbjjname &:& \SetCell{font=\ttfamily, bg=graybg} \kodeDaerah & \SetCell[c=2]{l} \daerahKampus & \\
 %        &&&& \\
-%        \TutorPengampu &:& \SetCell[c=3]{l} \namaPengampu && \\
-%        \MataKuliah &:& \SetCell[c=2]{font=\ttfamily, bg=graybg} \kodeMataKuliah && \namaMataKuliah \\
-%        \Kelas &:& \SetCell[c=3]{l} \kodeKelas &&
+%        \tutorpengampuname &:& \SetCell[c=3]{l} \namaPengampu && \\
+%        \matakuliahname &:& \SetCell[c=2]{font=\ttfamily, bg=graybg} \kodeMataKuliah && \namaMataKuliah \\
+%        \kelasname &:& \SetCell[c=3]{l} \kodeKelas &&
 %    \end{tblr}
 %}
 \end{center}

@@ -688,10 +688,10 @@ s
         % --- Baris Satu Header ---
         \newcommand{\headinfo@barisSatu}{%
             \ifdef{\tugasKe}{%
-                \textit{\headinfo@judul} $\mid$ \textit{\Tugas\ \tugasKe}%
+                \textit{\headinfo@judul} $\mid$ \textit{\tugasname\ \tugasKe}%
             }{%
                 \ifdef{\sesiKe}{%
-                    \textit{\headinfo@judul}\ $\mid$ \textit{\Sesi\ \sesiKe}%
+                    \textit{\headinfo@judul}\ $\mid$ \textit{\sesiname\ \sesiKe}%
                 }{%
                     \textit{\headinfo@judul}%
                 }%

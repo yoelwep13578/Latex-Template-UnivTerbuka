@@ -35,15 +35,15 @@
             \ifundef{\judul}{%
                 \ifundef{\captionsindonesian}{%
                     \ifdef{\tugasKe}{%
-                        \skemaPembelajaran\ \Tugas\ \tugasKe
+                        \skemaPembelajaran\ \tugasname\ \tugasKe
                     }{%
-                        \skemaPembelajaran\ \Tugas\, \Sesi\ \sesiKe
+                        \skemaPembelajaran\ \tugasname\, \sesiname\ \sesiKe
                     }%
                 }{%
                     \ifdef{\tugasKe}{%
-                        \Tugas\ \skemaPembelajaran\ \tugasKe
+                        \tugasname\ \skemaPembelajaran\ \tugasKe
                     }{%
-                        \Tugas\ \skemaPembelajaran\ \Sesi\ \sesiKe
+                        \tugasname\ \skemaPembelajaran\ \sesiname\ \sesiKe
                     }%
                 }%
             }{%
@@ -55,7 +55,7 @@
     \ifdef{\namaMataKuliah}{
         {\setstretch{1}\large
             \textbf{\MakeUppercase{%
-                \ifundef{\captionsindonesian}{\namaMataKuliah}{\MataKuliah\ \namaMataKuliah}%
+                \ifundef{\captionsindonesian}{\namaMataKuliah}{\matakuliahname\ \namaMataKuliah}%
         }}}%
         
         {\setstretch{1}\large\textbf{\kodeMataKuliah}}%
@@ -73,25 +73,25 @@
     \vfill
     
     % --- Tutor Pengampu dan Mahasiswa ---
-    {\textbf{\MakeUppercase{\TutorPengampu}}} \\
+    {\textbf{\MakeUppercase{\tutorpengampuname}}} \\
     
     \namaPengampu
     
     \linesskip{1}
     
-    {\setstretch{1}\textbf{\MakeUppercase{\DisusunOleh}}}
+    {\setstretch{1}\textbf{\MakeUppercase{\disusunolehname}}}
     
     {\setstretch{1}
         \ifdef{\kodeKelas}{%
             \begin{tabular}{@{}l@{\;}c@{\;}l}
-                \Nama &:& \namaMahasiswa \\
-                \NomorIndukM &:& \nimMahasiswa \\
-                \KodeKelas &:& \kodeKelas
+                \namaname &:& \namaMahasiswa \\
+                \nimname &:& \nimMahasiswa \\
+                \kodekelasname &:& \kodeKelas
             \end{tabular}%
         }{%
             \begin{tabular}{@{}l@{\;}c@{\;}l}
-                \Nama &:& \namaMahasiswa \\
-                \NomorIndukM &:& \nimMahasiswa
+                \namaname &:& \namaMahasiswa \\
+                \nimname &:& \nimMahasiswa
             \end{tabular}%
         }%
     }
@@ -100,14 +100,14 @@
     
     {\setstretch{1}\template@size@subsection
         \ifundef{\captionsindonesian}{%
-            \textbf{\MakeUppercase{\prodi\ \ProgramStudi}} \\
-            \textbf{\MakeUppercase{\Fakultas\ of \fakultas}} \\
+            \textbf{\MakeUppercase{\prodi\ \programstudiname}} \\
+            \textbf{\MakeUppercase{\fakultasname\ of \fakultas}} \\
             \ifdefstring{\kampus}{Universitas Terbuka}{%
                 \ifdefstring{\negaraMahasiswa}{Indonesia}{%
-                    \textbf{\MakeUppercase{UT \daerahKampus\ \UPBJJ}} \\
+                    \textbf{\MakeUppercase{UT \daerahKampus\ \upbjjname}} \\
                     \textbf{\MakeUppercase{\kampusENG}} \\
                 }{%
-                    \textbf{\MakeUppercase{\UTLayananLuarNegeri\ (\negaraMahasiswa)}} \\
+                    \textbf{\MakeUppercase{\utlayananluarnegeriname\ (\negaraMahasiswa)}} \\
                     \textbf{\MakeUppercase{\kampusENG}} \\
                 }%
             }{%
@@ -115,14 +115,14 @@
                 \textbf{\MakeUppercase{\daerahKampus}} \\
             }%
         }{%
-            \textbf{\MakeUppercase{\ProgramStudi\ \prodi}} \\
-            \textbf{\MakeUppercase{\Fakultas\ \fakultas}} \\
+            \textbf{\MakeUppercase{\programstudiname\ \prodi}} \\
+            \textbf{\MakeUppercase{\fakultasname\ \fakultas}} \\
             \ifdefstring{\kampus}{Universitas Terbuka}{%
                 \ifdefstring{\negaraMahasiswa}{Indonesia}{%
-                    \textbf{\MakeUppercase{\UTDaerah\ \daerahKampus}} \\
+                    \textbf{\MakeUppercase{\utdaerahname\ \daerahKampus}} \\
                     \textbf{\MakeUppercase{\kampus}} \\
                 }{%
-                    \textbf{\MakeUppercase{\UTLayananLuarNegeri\ \negaraMahasiswa}} \\
+                    \textbf{\MakeUppercase{\utlayananluarnegeriname\ \negaraMahasiswa}} \\
                     \textbf{\MakeUppercase{\kampus}} \\
                 }%
             }{%

@@ -24,30 +24,30 @@
 \makeatletter
 \ifdef{\chapter}{%
     \ifboolexpr{ test {\ifdefstring{\template@soaljawab}{true}} or test {\ifdefstring{\template@heading}{apalike}} }{%
-        \newtheorem{theorem}{\Teorema} % Teorema
+        \newtheorem{theorem}{\teoremaname} % Teorema
         \renewcommand{\thetheorem}{\arabic{theorem}}
     }{%
-        \newtheorem{theorem}{\Teorema}[chapter] % Teorema
+        \newtheorem{theorem}{\teoremaname}[chapter] % Teorema
         \renewcommand{\thetheorem}{\arabic{chapter}.\arabic{theorem}}
     }
 }{%
-    \newtheorem{theorem}{\Teorema} % Teorema
+    \newtheorem{theorem}{\teoremaname} % Teorema
     \renewcommand{\thetheorem}{\arabic{theorem}}
 }
 \makeatother
 
 \newaliascnt{lemma}{theorem}
-\newtheorem{lemma}[lemma]{\Lema} % Lema
+\newtheorem{lemma}[lemma]{\lemaname} % Lema
 \aliascntresetthe{lemma}
 
 \theoremstyle{definition}
 \newaliascnt{definition}{theorem}
-\newtheorem{definition}[definition]{\Definisi} % Definisi
+\newtheorem{definition}[definition]{\definisiname} % Definisi
 \aliascntresetthe{definition}
 
 \theoremstyle{remark}
 \newaliascnt{example}{theorem}
-\newtheorem{example}[example]{\Contoh} % Contoh
+\newtheorem{example}[example]{\contohname} % Contoh
 \aliascntresetthe{example}
 
 

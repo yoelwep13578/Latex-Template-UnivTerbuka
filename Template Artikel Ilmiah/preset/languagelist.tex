@@ -24,88 +24,90 @@
 %========================%
 
 % --- Skema Pembelajaran ---
-\newcommand{\TutorialOnline}{Online Tutorial}
-\newcommand{\TutorialWebinar}{Webinar Tutorial}
-\newcommand{\TutorialTatapMuka}{Face-to-Face Tutorial}
+\newcommand{\tutonname}{Online Tutorial}
+\newcommand{\tuwebname}{Webinar Tutorial}
+\newcommand{\ttmname}{Face-to-Face Tutorial}
 %
 % --- Tutor atau Dosen ---
 %
-\newcommand{\Pengampu}{Tutor}
-\newcommand{\TutorPengampu}{Tutor}
+\newcommand{\pengampuname}{Tutor}
+\newcommand{\tutorpengampuname}{Tutor}
+% Istilah "Dosen" jika kampus bukan UT atau fakultas bukan Kedokteran
 \ifboolexpr{ test {\ifdefstring{\kampus}{Universitas Terbuka}} or test {\ifdefstring{\fakultas}{Kedokteran}} }{}{%
-    \renewcommand{\TutorPengampu}{Lecturer}%
-    \renewcommand{\Pengampu}{Lecturer}%
+    \renewcommand{\tutorpengampuname}{Lecturer}%
+    \renewcommand{\pengampuname}{Lecturer}%
 }%
-\newcommand{\DosenPembimbing}{Thesis Advisor}
+%
+\newcommand{\dosenpembimbingname}{Thesis Advisor}
 %
 % --- Data ---
 %
-\newcommand{\LembarJawaban}{Answer Sheet}
-\newcommand{\Tugas}{Assignment}
-\newcommand{\Sesi}{Session}
-\newcommand{\Diskusi}{Discussion}
-\newcommand{\DiskusiKe}{Discussion}
+\newcommand{\lembarjawabanname}{Answer Sheet}
+\newcommand{\tugasname}{Assignment}
+\newcommand{\sesiname}{Session}
+\newcommand{\diskusiname}{Discussion}
+\newcommand{\diskusikename}{Discussion}
 %
-\newcommand{\DisusunOleh}{Prepared by}
-\newcommand{\Nama}{Name}
-\newcommand{\NomorIndukM}{Student ID}
-\newcommand{\ProgramStudi}{Study Program}
-\newcommand{\Fakultas}{Faculty}
-\newcommand{\MataKuliah}{Subject/Course}
-\newcommand{\Kelas}{Class}
-\newcommand{\KodeKelas}{Class}
-\newcommand{\Daerah}{Region}
-\newcommand{\UPBJJ}{Regional Office}
-\newcommand{\UTDaerah}{UT Regional Office}
-\newcommand{\UTLayananLuarNegeri}{UT Overseas Student Service}
-\newcommand{\UTLLN}{UT OSS}
+\newcommand{\disusunolehname}{Prepared by}
+\newcommand{\namaname}{Name}
+\newcommand{\nimname}{Student ID}
+\newcommand{\programstudiname}{Study Program}
+\newcommand{\fakultasname}{Faculty}
+\newcommand{\matakuliahname}{Subject/Course}
+\newcommand{\kelasname}{Class}
+\newcommand{\kodekelasname}{Class}
+\newcommand{\daerahname}{Region}
+\newcommand{\upbjjname}{Regional Office}
+\newcommand{\utdaerahname}{UT Regional Office}
+\newcommand{\utlayananluarnegeriname}{UT Overseas Student Service}
+\newcommand{\utllnname}{UT OSS}
 %
 % --- Judul Biasa ---
 %
-\newcommand{\Soal}{Questions}
-\newcommand{\Jawaban}{Answers}
+\newcommand{\soalname}{Questions}
+\newcommand{\jawabanname}{Answers}
 %
 % --- Judul Ilmiah ---
 %
-\newcommand{\KataPengantar}{Preface}
+\newcommand{\katapengantarname}{Preface}
 \newcommand{\listappendicesname}{List of Appendices}
 % --- Bab/Bagian 1
-\newcommand{\Pendahuluan}{Introduction}
-\newcommand{\LatarBelakang}{Background}
-\newcommand{\LatarBelakangPenelitian}{Background of the Study}
-\newcommand{\RumusanMasalah}{Problem Statement}
-\newcommand{\RumusanMasalahPoin}{Research Questions}
-\newcommand{\Tujuan}{Objectives}
-\newcommand{\TujuanPenelitian}{Research Objectives}
+\newcommand{\pendahuluanname}{Introduction}
+\newcommand{\latarbelakangname}{Background}
+\newcommand{\latarbelakangpenelitianname}{Background of the Study}
+\newcommand{\rumusanmasalahname}{Problem Statement}
+\newcommand{\rumusanmasalahpenelitianname}{Research Questions}
+\newcommand{\tujuanname}{Objectives}
+\newcommand{\tujuanpenelitianname}{Research Objectives}
 % --- Bab/Bagian 2
-\newcommand{\KajianTeori}{Theoretical Framework}
-\newcommand{\KajianPustaka}{Literature Review}
-\newcommand{\KerangkaPikir}{Conceptual Framework}
-\newcommand{\KerangkaPemikiran}{Theoretical and Conceptual Framework}
-\newcommand{\Metode}{Methods}
-\newcommand{\MetodePenelitian}{Research Methods}
-\newcommand{\Metodologi}{Methodology}
-\newcommand{\MetodologiPenelitian}{Research Methodology}
+\newcommand{\kajianteoriname}{Theoretical Framework}
+\newcommand{\kajianpustakaname}{Literature Review}
+\newcommand{\kerangkapikirname}{Conceptual Framework}
+\newcommand{\kerangkapemikiranname}{Theoretical and Conceptual Framework}
+\newcommand{\metodename}{Methods}
+\newcommand{\metodepenelitianname}{Research Methods}
+\newcommand{\metodologiname}{Methodology}
+\newcommand{\metodologipenelitianname}{Research Methodology}
 % --- Bab/Bagian 3
-\newcommand{\Pembahasan}{Discussion}
-\newcommand{\HasilDanPembahasan}{Results and Discussion}
-\newcommand{\TemuanDanPembahasan}{Findings and Discussion}
+\newcommand{\pembahasanname}{Discussion}
+\newcommand{\hasildanpembahasanname}{Results and Discussion}
+\newcommand{\temuandanpembahasanname}{Findings and Discussion}
 % --- Bab/Bagian 4
-\newcommand{\Penutup}{Closure}
-\newcommand{\Kesimpulan}{Conclusions}
-\newcommand{\Saran}{Suggestions}
-\newcommand{\Rekomendasi}{Recommendations}
+\newcommand{\penutupname}{Closure}
+\newcommand{\kesimpulanname}{Conclusions}
+\newcommand{\saranname}{Suggestions}
+\newcommand{\rekomendasiname}{Recommendations}
 % --- Lampiran
-\newcommand{\LampiranSatu}{Appendix}
-\newcommand{\LampiranBanyak}{Appendices}
+\newcommand{\lampiranname}{Appendix}
+\newcommand{\lampiranlampiranname}{Appendices}
 \newcommand{\appendicesname}{Appendices}
 %
 % --- Teorema Matematika ----
 %
-\newcommand{\Teorema}{Theorem}
-\newcommand{\Lema}{Lemma}
-\newcommand{\Definisi}{Definition}
-\newcommand{\Contoh}{Example}
+\newcommand{\teoremaname}{Theorem}
+\newcommand{\lemaname}{Lemma}
+\newcommand{\definisiname}{Definition}
+\newcommand{\contohname}{Example}
 %
 % --- Istilah Lainnya ---
 %
@@ -119,93 +121,94 @@
 
 \ifundef{\captionsindonesian}{}{
     % --- Skema Pembelajaran ---
-    \renewcommand{\TutorialOnline}{Tutorial \textit{Online}}
-    \renewcommand{\TutorialWebinar}{Tutorial \textit{Webinar}}
-    \renewcommand{\TutorialTatapMuka}{Tutorial Tatap Muka}
+    \renewcommand{\tutonname}{Tutorial \textit{Online}}
+    \renewcommand{\tuwebname}{Tutorial \textit{Webinar}}
+    \renewcommand{\ttmname}{Tutorial Tatap Muka}
     %
     % --- Tutor atau Dosen ---
     %
+    % Istilah "Tutor" jika kampus adalah UT atau fakultas adalah Kedokteran
     \ifboolexpr{ test {\ifdefstring{\kampus}{Universitas Terbuka}} or test {\ifdefstring{\fakultas}{Kedokteran}} }{%
-        \renewcommand{\TutorPengampu}{Tutor Pengampu}%
-        \renewcommand{\Pengampu}{Tutor}%
+        \renewcommand{\tutorpengampuname}{Tutor Pengampu}%
+        \renewcommand{\pengampuname}{Tutor}%
     }{%
-        \renewcommand{\TutorPengampu}{Dosen Pengampu}%
-        \renewcommand{\Pengampu}{Dosen}%
+        \renewcommand{\tutorpengampuname}{Dosen Pengampu}%
+        \renewcommand{\pengampuname}{Dosen}%
     }%
     \ifdefstring{\kampus}{Universitas Terbuka}{%
-        \renewcommand{\DosenPembimbing}{Pembimbing}%
+        \renewcommand{\dosenpembimbingname}{Pembimbing}%
     }{%
-        \renewcommand{\DosenPembimbing}{Dosen Pembimbing}
+        \renewcommand{\dosenpembimbingname}{Dosen Pembimbing}
     }%
     %
     % --- Data ---
     %
-    \renewcommand{\LembarJawaban}{Lembar Jawaban}
-    \renewcommand{\Tugas}{Tugas}
-    \renewcommand{\Sesi}{Sesi}
-    \renewcommand{\Diskusi}{Diskusi}
-    \renewcommand{\DiskusiKe}{Diskusi ke-}
+    \renewcommand{\lembarjawabanname}{Lembar Jawaban}
+    \renewcommand{\tugasname}{Tugas}
+    \renewcommand{\sesiname}{Sesi}
+    \renewcommand{\diskusiname}{Diskusi}
+    \renewcommand{\diskusikename}{Diskusi ke-}
     %
-    \renewcommand{\DisusunOleh}{Disusun Oleh}
-    \renewcommand{\Nama}{Nama}
-    \renewcommand{\NomorIndukM}{NIM}
-    \renewcommand{\ProgramStudi}{Program Studi}
-    \renewcommand{\Fakultas}{Fakultas}
-    \renewcommand{\MataKuliah}{Mata Kuliah}
-    \renewcommand{\Kelas}{Kelas}
-    \renewcommand{\KodeKelas}{Kode Kelas}
-    \renewcommand{\Daerah}{Daerah}
-    \renewcommand{\UPBJJ}{UPBJJ}
-    \renewcommand{\UTDaerah}{UT Daerah}
-    \renewcommand{\UTLayananLuarNegeri}{UT Layanan Luar Negeri}
-    \renewcommand{\UTLLN}{UT LLN}
+    \renewcommand{\disusunolehname}{Disusun Oleh}
+    \renewcommand{\namaname}{Nama}
+    \renewcommand{\nimname}{NIM}
+    \renewcommand{\programstudiname}{Program Studi}
+    \renewcommand{\fakultasname}{Fakultas}
+    \renewcommand{\matakuliahname}{Mata Kuliah}
+    \renewcommand{\kelasname}{Kelas}
+    \renewcommand{\kodekelasname}{Kode Kelas}
+    \renewcommand{\daerahname}{Daerah}
+    \renewcommand{\upbjjname}{UPBJJ}
+    \renewcommand{\utdaerahname}{UT Daerah}
+    \renewcommand{\utlayananluarnegeriname}{UT Layanan Luar Negeri}
+    \renewcommand{\utllnname}{UT LLN}
     %
     % --- Judul Biasa ---
     %
-    \renewcommand{\Soal}{Soal}
-    \renewcommand{\Jawaban}{Jawaban}
+    \renewcommand{\soalname}{Soal}
+    \renewcommand{\jawabanname}{Jawaban}
     %
     % --- Judul Ilmiah ---
     %
-    \renewcommand{\KataPengantar}{Kata Pengantar}
+    \renewcommand{\katapengantarname}{Kata Pengantar}
     \renewcommand{\listappendicesname}{Daftar Lampiran}
     % --- Bab/Bagian 1
-    \renewcommand{\Pendahuluan}{Pendahuluan}
-    \renewcommand{\LatarBelakang}{Latar Belakang}
-    \renewcommand{\LatarBelakangPenelitian}{Latar Belakang Penelitian}
-    \renewcommand{\RumusanMasalah}{Rumusan Masalah}
-    \renewcommand{\RumusanMasalahPoin}{Rumusan Masalah}
-    \renewcommand{\Tujuan}{Tujuan}
-    \renewcommand{\TujuanPenelitian}{Tujuan Penelitian}
+    \renewcommand{\pendahuluanname}{Pendahuluan}
+    \renewcommand{\latarbelakangname}{Latar Belakang}
+    \renewcommand{\latarbelakangpenelitianname}{Latar Belakang Penelitian}
+    \renewcommand{\rumusanmasalahname}{Rumusan Masalah}
+    \renewcommand{\rumusanmasalahpenelitianname}{Rumusan Masalah}
+    \renewcommand{\tujuanname}{Tujuan}
+    \renewcommand{\tujuanpenelitianname}{Tujuan Penelitian}
     % --- Bab/Bagian 2
-    \renewcommand{\KajianTeori}{Kajian Teori}
-    \renewcommand{\KajianPustaka}{Kajian Pustaka}
-    \renewcommand{\KerangkaPikir}{Kerangka Pikir}
-    \renewcommand{\KerangkaPemikiran}{Kerangka Pemikiran}
-    \renewcommand{\Metode}{Metode}
-    \renewcommand{\MetodePenelitian}{Metode Penelitian}
-    \renewcommand{\Metodologi}{Metodologi}
-    \renewcommand{\MetodologiPenelitian}{Metodologi Penelitian}
+    \renewcommand{\kajianteoriname}{Kajian Teori}
+    \renewcommand{\kajianpustakaname}{Kajian Pustaka}
+    \renewcommand{\kerangkapikirname}{Kerangka Pikir}
+    \renewcommand{\kerangkapemikiranname}{Kerangka Pemikiran}
+    \renewcommand{\metodename}{Metode}
+    \renewcommand{\metodepenelitianname}{Metode Penelitian}
+    \renewcommand{\metodologiname}{Metodologi}
+    \renewcommand{\metodologipenelitianname}{Metodologi Penelitian}
     % --- Bab/Bagian 3
-    \renewcommand{\Pembahasan}{Pembahasan}
-    \renewcommand{\HasilDanPembahasan}{Hasil dan Pembahasan}
-    \renewcommand{\TemuanDanPembahasan}{Hasil Temuan dan Pembahasan}
+    \renewcommand{\pembahasanname}{Pembahasan}
+    \renewcommand{\hasildanpembahasanname}{Hasil dan Pembahasan}
+    \renewcommand{\temuandanpembahasanname}{Hasil Temuan dan Pembahasan}
     % --- Bab/Bagian 4
-    \renewcommand{\Penutup}{Penutup}
-    \renewcommand{\Kesimpulan}{Kesimpulan}
-    \renewcommand{\Saran}{Saran}
-    \renewcommand{\Rekomendasi}{Rekomendasi}
+    \renewcommand{\penutupname}{Penutup}
+    \renewcommand{\kesimpulanname}{Kesimpulan}
+    \renewcommand{\saranname}{Saran}
+    \renewcommand{\rekomendasiname}{Rekomendasi}
     % --- Lampiran
-    \renewcommand{\LampiranSatu}{Lampiran}
-    \renewcommand{\LampiranBanyak}{Lampiran}
+    \renewcommand{\lampiranname}{Lampiran}
+    \renewcommand{\lampiranlampiranname}{Lampiran-Lampiran}
     \renewcommand{\appendicesname}{Lampiran}
     %
     % --- Teorema Matematika ----
     %
-    \renewcommand{\Teorema}{Teorema}
-    \renewcommand{\Lema}{Lema}
-    \renewcommand{\Definisi}{Definisi}
-    \renewcommand{\Contoh}{Contoh}
+    \renewcommand{\teoremaname}{Teorema}
+    \renewcommand{\lemaname}{Lema}
+    \renewcommand{\definisiname}{Definisi}
+    \renewcommand{\contohname}{Contoh}
     %
     % --- Nama Bulan dalam Bahasa Indonesia ---
     %

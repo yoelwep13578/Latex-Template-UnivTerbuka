@@ -34,9 +34,9 @@
     {\setstretch{1}\template@size@section\textbf{\MakeUppercase{%
         \ifundef{\judul}{%
             \ifundef{\captionsindonesian}{%
-                \skemaPembelajaran\ \Tugas\ \tugasKe
+                \skemaPembelajaran\ \tugasname\ \tugasKe
             }{%
-                \Tugas\ \skemaPembelajaran\ \tugasKe
+                \tugasname\ \skemaPembelajaran\ \tugasKe
             }%
         }{%
             \judul
@@ -61,13 +61,13 @@
     \vfill
     
     % --- Mahasiswa ---
-    {\setstretch{1}\textbf{\DisusunOleh:}}
+    {\setstretch{1}\textbf{\disusunolehname:}}
     
     {\setstretch{1}\bfseries
         \begin{tabular}{@{}l@{\hspace{4pt}}c@{\hspace{4pt}}l}
-            \Nama &:& \namaMahasiswa \\
-            \NomorIndukM &:& \nimMahasiswa \\
-            \ProgramStudi &:& \prodi
+            \namaname &:& \namaMahasiswa \\
+            \nimname &:& \nimMahasiswa \\
+            \programstudiname &:& \prodi
         \end{tabular}
     }
     
@@ -75,12 +75,12 @@
     
     {\setstretch{1}\template@size@subsection
         \ifundef{\captionsindonesian}{
-            \textbf{\MakeUppercase{\Fakultas\ of \fakultasENG}} \\
+            \textbf{\MakeUppercase{\fakultasname\ of \fakultasENG}} \\
             \textbf{\MakeUppercase{\kampusENG}} \\
             \textbf{\MakeUppercase{\daerahKampus}} \\
             \textbf{\tahun}
         }{
-            \textbf{\MakeUppercase{\Fakultas\ \fakultas}} \\
+            \textbf{\MakeUppercase{\fakultasname\ \fakultas}} \\
             \textbf{\MakeUppercase{\kampus}} \\
             \textbf{\MakeUppercase{\daerahKampus}} \\
             \textbf{\tahun}
